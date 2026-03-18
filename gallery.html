@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Our Design Gallery</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="container grid">
+
+  <!-- Replace images with your real designs -->
+  <img src="kossy.png (2).png" onclick="openImage(this.src)">
+  <img src="koo.png.png" onclick="openImage(this.src)">
+  <img src="ko.png" onclick="openImage(this.src)">
+  <img src="k.png" onclick="openImage(this.src)">
+  <img src="kk.png" onclick="openImage(this.src)">
+  
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeImage()">
+  <img id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

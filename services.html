@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Our Services</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="container grid">
+  <div class="card">
+    <h3>Posters</h3>
+    <p>Burial, Event, Business Posters</p>
+  </div>
+
+  <div class="card">
+    <h3>Birthday Cards</h3>
+    <p>Creative birthday designs</p>
+  </div>
+
+  <div class="card">
+    <h3>Wedding Cards</h3>
+    <p>Beautiful wedding invitations</p>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Place Your Order</h2>
+  <form id="orderForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="text" placeholder="Phone Number" required>
+    <select required>
+      <option value="">Select Service</option>
+      <option>Poster</option>
+      <option>Birthday Card</option>
+      <option>Wedding Card</option>
+    </select>
+    <textarea placeholder="Describe your design..." required></textarea>
+    <button type="submit">Submit Order</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
